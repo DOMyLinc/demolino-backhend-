@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Trials - Music Evaluation Platform for Emerging Artists</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-music"></i>
+                    <span>Track Trials</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="discover.html">Discover</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="forum.html">Community</a></li>
+                    <li><a href="submit.html">Submit Track</a></li>
+                    <li><a href="profile.html">Artists</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#login" class="btn-secondary">Sign In</a>
+                    <a href="#signup" class="btn-primary">Get Started</a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="audio-visualizer">
+            <canvas id="visualizerCanvas"></canvas>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Your Music Deserves <span class="gradient-text">Real Feedback</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Join the premier platform where emerging artists get honest evaluations, 
+                    industry professionals discover new talent, and music gets the recognition it deserves.
+                </p>
+                <div class="hero-cta">
+                    <a href="submit.html" class="btn-primary btn-large">
+                        <i class="fas fa-upload"></i> Submit Your Track
+                    </a>
+                    <a href="discover.html" class="btn-outline btn-large">
+                        <i class="fas fa-play"></i> Explore Music
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">12,500+</span>
+                        <span class="stat-label">Tracks Submitted</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">8,200+</span>
+                        <span class="stat-label">Active Artists</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">450+</span>
+                        <span class="stat-label">Industry Pros</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Track Trials?</h2>
+                <p class="section-subtitle">Everything you need to grow your music career</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Professional Ratings</h3>
+                    <p>Get detailed feedback from industry professionals, producers, and fellow artists with our comprehensive 5-star rating system.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Genre Leaderboards</h3>
+                    <p>Compete for the top spot in your genre. Get discovered by climbing the rankings and gaining exposure.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Community Feedback</h3>
+                    <p>Engage with a vibrant community of music enthusiasts who provide constructive criticism and support.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Audio Analysis</h3>
+                    <p>Leverage cutting-edge AI technology for objective technical analysis of your track's quality and production.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Artist Profiles</h3>
+                    <p>Showcase your work with professional artist pages featuring your tracks, stats, and growth over time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Contests & Prizes</h3>
+                    <p>Participate in regular competitions for chances to win exposure, studio time, and collaboration opportunities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Tracks -->
+    <section class="trending">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending This Week</h2>
+                <a href="discover.html" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="tracks-grid">
+                <div class="track-card">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=400" alt="Track artwork">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="track-ranking">#1</div>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Neon Dreams</h3>
+                        <p class="track-artist">by Alex Rivers</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Electronic</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400" alt="Track artwork">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="track-ranking">#2</div>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Midnight Groove</h3>
+                        <p class="track-artist">by Sarah Chen</p>
+                        <div class="track-meta">
+                            <span class="track-genre">R&B</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400" alt="Track artwork">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="track-ranking">#3</div>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Rise Up</h3>
+                        <p class="track-artist">by Marcus Stone</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Hip-Hop</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="track-card">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400" alt="Track artwork">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="track-ranking">#4</div>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Acoustic Soul</h3>
+                        <p class="track-artist">by Emma Wilson</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Indie</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Get started in 3 simple steps</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h3>Upload Your Track</h3>
+                    <p>Submit your music with detailed metadata including title, genre, and description. Our platform supports all major audio formats.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Get Evaluated</h3>
+                    <p>Receive ratings and feedback from our community of artists, producers, and industry professionals. AI analysis included.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Grow & Get Discovered</h3>
+                    <p>Climb the leaderboards, build your profile, and connect with industry professionals looking for fresh talent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Artists Say</h2>
+                <p class="section-subtitle">Real feedback from real musicians</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Track Trials helped me refine my sound and connect with a producer who's now working on my EP. The feedback is honest and constructive."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Artist">
+                        <div>
+                            <h4>Jessica Martinez</h4>
+                            <span>Pop Artist</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As an A&R rep, Track Trials has become my go-to platform for discovering fresh talent. The rating system helps me find quality tracks quickly."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Industry Pro">
+                        <div>
+                            <h4>David Chen</h4>
+                            <span>A&R Manager</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The AI analysis feature is incredible. It gave me technical insights I never would have caught on my own. My production quality has improved dramatically."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Producer">
+                        <div>
+                            <h4>Mike Johnson</h4>
+                            <span>Producer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Take Your Music to the Next Level?</h2>
+                <p>Join thousands of artists who are getting real feedback and building their careers on Track Trials.</p>
+                <div class="cta-buttons">
+                    <a href="submit.html" class="btn-primary btn-large">Submit Your Track Now</a>
+                    <a href="#signup" class="btn-outline btn-large">Create Free Account</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-music"></i>
+                        <span>Track Trials</span>
+                    </div>
+                    <p>Empowering artists through honest feedback and community-driven music evaluation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="discover.html">Discover Music</a></li>
+                        <li><a href="submit.html">Submit Track</a></li>
+                        <li><a href="leaderboard.html">Leaderboards</a></li>
+                        <li><a href="forum.html">Community Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Track Trials. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"19a393b54aab4d848a888fa7ccc6f857","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

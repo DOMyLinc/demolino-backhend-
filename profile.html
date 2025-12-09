@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Profile - Track Trials</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="profile-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-music"></i>
+                    <span>Track Trials</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="discover.html">Discover</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="forum.html">Community</a></li>
+                    <li><a href="submit.html">Submit Track</a></li>
+                    <li><a href="profile.html" class="active">Artists</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#login" class="btn-secondary">Sign In</a>
+                    <a href="#signup" class="btn-primary">Get Started</a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Header -->
+    <section class="profile-header">
+        <div class="profile-banner">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=1600&h=400&fit=crop" alt="Profile Banner">
+        </div>
+        <div class="container">
+            <div class="profile-header-content">
+                <div class="profile-avatar-section">
+                    <div class="profile-avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" alt="Sarah Martinez">
+                    </div>
+                    <div class="profile-info">
+                        <h1 class="profile-name">Sarah Martinez</h1>
+                        <p class="profile-genre">Electronic • Pop • Indie</p>
+                        <div class="profile-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Los Angeles, CA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-actions">
+                    <button class="btn-primary">
+                        <i class="fas fa-user-plus"></i> Follow
+                    </button>
+                    <button class="btn-outline">
+                        <i class="fas fa-share-alt"></i> Share
+                    </button>
+                    <button class="btn-outline">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Stats -->
+    <section class="profile-stats-section">
+        <div class="container">
+            <div class="profile-stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">24</span>
+                        <span class="stat-label">Tracks</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">4.6</span>
+                        <span class="stat-label">Avg Rating</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">45.2K</span>
+                        <span class="stat-label">Total Plays</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <span class="stat-value">3.8K</span>
+                        <span class="stat-label">Followers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Content -->
+    <section class="profile-content">
+        <div class="container">
+            <div class="profile-layout">
+                <!-- Main Content -->
+                <div class="profile-main">
+                    <!-- About Section -->
+                    <div class="profile-section">
+                        <h2 class="section-title">About</h2>
+                        <div class="about-content">
+                            <p>Sarah Martinez is an emerging electronic music producer and DJ from Los Angeles. With a unique blend of melodic house and indie-pop influences, she creates atmospheric soundscapes that resonate with listeners worldwide.</p>
+                            <p>Her journey into music production began in 2019, and since then, she has been consistently releasing tracks that have gained recognition in the underground electronic scene. Sarah's music is characterized by lush synthesizers, emotive melodies, and carefully crafted production.</p>
+                        </div>
+                        <div class="social-links-profile">
+                            <a href="#" class="social-link"><i class="fab fa-spotify"></i> Spotify</a>
+                            <a href="#" class="social-link"><i class="fab fa-soundcloud"></i> SoundCloud</a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i> Instagram</a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                        </div>
+                    </div>
+
+                    <!-- Tracks Section -->
+                    <div class="profile-section">
+                        <div class="section-header-row">
+                            <h2 class="section-title">Tracks</h2>
+                            <div class="sort-dropdown">
+                                <select class="sort-select">
+                                    <option value="recent">Most Recent</option>
+                                    <option value="popular">Most Popular</option>
+                                    <option value="rated">Highest Rated</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="tracks-list">
+                            <!-- Track 1 -->
+                            <div class="profile-track-item">
+                                <div class="track-artwork-small">
+                                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=400" alt="Neon Dreams">
+                                    <button class="play-btn-overlay">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                                <div class="track-details">
+                                    <h3 class="track-name">Neon Dreams</h3>
+                                    <div class="track-meta-info">
+                                        <span class="track-date"><i class="fas fa-calendar"></i> 2 weeks ago</span>
+                                        <span class="track-genre-tag">Electronic</span>
+                                    </div>
+                                </div>
+                                <div class="track-metrics">
+                                    <div class="metric">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                    </div>
+                                    <div class="metric">
+                                        <i class="fas fa-play"></i>
+                                        <span>12.5K</span>
+                                    </div>
+                                    <div class="metric">
+                                        <i class="fas fa-comment"></i>
+                                        <span>234</span>
+                                    </div>
+                                </div>
+                                <div class="track-actions-small">
+                                    <button class="action-btn-small" title="Like">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn-small" title="Share">
+                                        <i class="fas fa-share-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Track 2 -->
+                            <div class="profile-track-item">
+                                <div class="track-artwork-small">
+                                    <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400" alt="Midnight Groove">
+                                    <button class="play-btn-overlay">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                                <div class="track-details">
+                                    <h3 class="track-name">Midnight Groove</h3>
+                                    <div class="track-meta-info">
+                                        <span class="track-date"><i class="fas fa-calendar"></i> 1 month ago</span>
+                                        <span class="track-genre-tag">Pop</span>
+                                    </div>
+                                </div>
+                                <div class="track-metrics">
+                                    <div class="metric">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.7</span>
+                                    </div>
+                                    <div class="metric">
+                                        <i class="fas fa-play"></i>
+                                        <span>10.2K</span>
+                                    </div>
+                                    <div class="metric">
+                                        <i class="fas fa-comment"></i>
+                                        <span>189</span>
+                                    </div>
+                                </div>
+                                <div class="track-actions-small">
+                                    <button class="action-btn-small" title="Like">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn-small" title="Share">
+                                        <i class="fas fa-share-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Track 3 -->
+                            <div class="profile-track-item">
+                                <div class="track-artwork-small">
+                                    <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400" alt="Acoustic Soul">
+                                    <button class="play-btn-overlay">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                                <div class="track-details">
+                                    <h3 class="track-name">Acoustic Soul</h3>
+                                    <div class="track-meta-info">
+                                        <span class="track-date"><i class="fas fa-calendar"></i> 2 months ago</span>
+                                        <span class="track-genre-tag">Indie</span>
+                                    </div>
+                                </div>
+                                <div class="track-metrics">
+                                    <div class="metric">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.5</span>
+                                    </div>
+                                    <div class="metric">
+                                        <i class="fas fa-play"></i>
+                                        <span>8.3K</span>
+                                    </div>
+                                    <div class="metric">
+                                        <i class="fas fa-comment"></i>
+                                        <span>142</span>
+                                    </div>
+                                </div>
+                                <div class="track-actions-small">
+                                    <button class="action-btn-small" title="Like">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn-small" title="Share">
+                                        <i class="fas fa-share-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn-outline btn-block">
+                            <i class="fas fa-plus"></i> Load More Tracks
+                        </button>
+                    </div>
+
+                    <!-- Activity Section -->
+                    <div class="profile-section">
+                        <h2 class="section-title">Recent Activity</h2>
+                        <div class="activity-timeline">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-upload"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Uploaded a new track</strong> "Neon Dreams"</p>
+                                    <span class="activity-time">2 weeks ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Reached #1</strong> on Electronic leaderboard</p>
+                                    <span class="activity-time">3 weeks ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p><strong>Received 5-star review</strong> from industry professional</p>
+                                    <span class="activity-time">1 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="profile-sidebar">
+                    <!-- Achievements -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Achievements</h3>
+                        <div class="achievements-grid">
+                            <div class="achievement-badge" title="Reached #1 on leaderboard">
+                                <i class="fas fa-trophy"></i>
+                                <span>Top Ranked</span>
+                            </div>
+                            <div class="achievement-badge" title="100+ ratings received">
+                                <i class="fas fa-star"></i>
+                                <span>Highly Rated</span>
+                            </div>
+                            <div class="achievement-badge" title="10K+ total plays">
+                                <i class="fas fa-fire"></i>
+                                <span>Trending Artist</span>
+                            </div>
+                            <div class="achievement-badge" title="Active community member">
+                                <i class="fas fa-users"></i>
+                                <span>Community Star</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Top Genres -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Top Genres</h3>
+                        <div class="genre-bars">
+                            <div class="genre-bar-item">
+                                <div class="genre-bar-label">
+                                    <span>Electronic</span>
+                                    <span>45%</span>
+                                </div>
+                                <div class="genre-bar-fill-container">
+                                    <div class="genre-bar-fill" style="width: 45%;"></div>
+                                </div>
+                            </div>
+                            <div class="genre-bar-item">
+                                <div class="genre-bar-label">
+                                    <span>Pop</span>
+                                    <span>30%</span>
+                                </div>
+                                <div class="genre-bar-fill-container">
+                                    <div class="genre-bar-fill" style="width: 30%;"></div>
+                                </div>
+                            </div>
+                            <div class="genre-bar-item">
+                                <div class="genre-bar-label">
+                                    <span>Indie</span>
+                                    <span>25%</span>
+                                </div>
+                                <div class="genre-bar-fill-container">
+                                    <div class="genre-bar-fill" style="width: 25%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rating Distribution -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Rating Distribution</h3>
+                        <div class="rating-bars">
+                            <div class="rating-bar-item">
+                                <span class="rating-stars">5 <i class="fas fa-star"></i></span>
+                                <div class="rating-bar-container">
+                                    <div class="rating-bar-fill" style="width: 65%;"></div>
+                                </div>
+                                <span class="rating-count">156</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-stars">4 <i class="fas fa-star"></i></span>
+                                <div class="rating-bar-container">
+                                    <div class="rating-bar-fill" style="width: 25%;"></div>
+                                </div>
+                                <span class="rating-count">60</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-stars">3 <i class="fas fa-star"></i></span>
+                                <div class="rating-bar-container">
+                                    <div class="rating-bar-fill" style="width: 8%;"></div>
+                                </div>
+                                <span class="rating-count">19</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-stars">2 <i class="fas fa-star"></i></span>
+                                <div class="rating-bar-container">
+                                    <div class="rating-bar-fill" style="width: 2%;"></div>
+                                </div>
+                                <span class="rating-count">5</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="rating-stars">1 <i class="fas fa-star"></i></span>
+                                <div class="rating-bar-container">
+                                    <div class="rating-bar-fill" style="width: 0%;"></div>
+                                </div>
+                                <span class="rating-count">0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Member Since -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">Member Since</h3>
+                        <div class="member-info-box">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>January 2023</span>
+                        </div>
+                        <div class="member-info-box">
+                            <i class="fas fa-clock"></i>
+                            <span>Last active 2 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-music"></i>
+                        <span>Track Trials</span>
+                    </div>
+                    <p>Empowering artists through honest feedback and community-driven music evaluation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="discover.html">Discover Music</a></li>
+                        <li><a href="submit.html">Submit Track</a></li>
+                        <li><a href="leaderboard.html">Leaderboards</a></li>
+                        <li><a href="forum.html">Community Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Track Trials. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="profile-script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"19a393b54aab4d848a888fa7ccc6f857","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

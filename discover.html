@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Music - Track Trials</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="discover-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-music"></i>
+                    <span>Track Trials</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="discover.html" class="active">Discover</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="forum.html">Community</a></li>
+                    <li><a href="submit.html">Submit Track</a></li>
+                    <li><a href="profile.html">Artists</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#login" class="btn-secondary">Sign In</a>
+                    <a href="#signup" class="btn-primary">Get Started</a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Discover Music</h1>
+            <p class="page-subtitle">Explore thousands of tracks from emerging artists worldwide</p>
+        </div>
+    </section>
+
+    <!-- Search and Filters -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-wrapper">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" class="search-input" placeholder="Search by track name, artist, or genre...">
+                </div>
+                
+                <div class="filter-controls">
+                    <div class="filter-group">
+                        <label>Genre</label>
+                        <select id="genreFilter" class="filter-select">
+                            <option value="all">All Genres</option>
+                            <option value="electronic">Electronic</option>
+                            <option value="hip-hop">Hip-Hop</option>
+                            <option value="r&b">R&B</option>
+                            <option value="indie">Indie</option>
+                            <option value="rock">Rock</option>
+                            <option value="pop">Pop</option>
+                            <option value="jazz">Jazz</option>
+                            <option value="classical">Classical</option>
+                            <option value="country">Country</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label>Sort By</label>
+                        <select id="sortFilter" class="filter-select">
+                            <option value="newest">Newest</option>
+                            <option value="rating">Highest Rated</option>
+                            <option value="popular">Most Popular</option>
+                            <option value="trending">Trending</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label>Rating</label>
+                        <select id="ratingFilter" class="filter-select">
+                            <option value="all">All Ratings</option>
+                            <option value="5">5 Stars</option>
+                            <option value="4">4+ Stars</option>
+                            <option value="3">3+ Stars</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Genre Quick Filters -->
+    <section class="genre-pills">
+        <div class="container">
+            <div class="pills-wrapper">
+                <button class="genre-pill active" data-genre="all">All</button>
+                <button class="genre-pill" data-genre="electronic">Electronic</button>
+                <button class="genre-pill" data-genre="hip-hop">Hip-Hop</button>
+                <button class="genre-pill" data-genre="r&b">R&B</button>
+                <button class="genre-pill" data-genre="indie">Indie</button>
+                <button class="genre-pill" data-genre="rock">Rock</button>
+                <button class="genre-pill" data-genre="pop">Pop</button>
+                <button class="genre-pill" data-genre="jazz">Jazz</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tracks Grid -->
+    <section class="tracks-section">
+        <div class="container">
+            <div class="section-meta">
+                <p class="results-count">Showing <span id="trackCount">24</span> tracks</p>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid"><i class="fas fa-th"></i></button>
+                    <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                </div>
+            </div>
+            
+            <div class="tracks-grid" id="tracksGrid">
+                <!-- Track Card 1 -->
+                <div class="track-card" data-genre="electronic">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=400" alt="Neon Dreams">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="track-ranking">#1</div>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Neon Dreams</h3>
+                        <p class="track-artist">by Alex Rivers</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Electronic</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 12.5K</span>
+                            <span><i class="fas fa-comment"></i> 234</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Track Card 2 -->
+                <div class="track-card" data-genre="r&b">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400" alt="Midnight Groove">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="track-ranking">#2</div>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Midnight Groove</h3>
+                        <p class="track-artist">by Sarah Chen</p>
+                        <div class="track-meta">
+                            <span class="track-genre">R&B</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 10.2K</span>
+                            <span><i class="fas fa-comment"></i> 189</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Track Card 3 -->
+                <div class="track-card" data-genre="hip-hop">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400" alt="Rise Up">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                        <div class="track-ranking">#3</div>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Rise Up</h3>
+                        <p class="track-artist">by Marcus Stone</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Hip-Hop</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 9.8K</span>
+                            <span><i class="fas fa-comment"></i> 156</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Track Card 4 -->
+                <div class="track-card" data-genre="indie">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400" alt="Acoustic Soul">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Acoustic Soul</h3>
+                        <p class="track-artist">by Emma Wilson</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Indie</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.5</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 8.3K</span>
+                            <span><i class="fas fa-comment"></i> 142</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Track Card 5 -->
+                <div class="track-card" data-genre="rock">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=400" alt="Thunder Road">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Thunder Road</h3>
+                        <p class="track-artist">by The Crimson Kings</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Rock</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.4</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 7.9K</span>
+                            <span><i class="fas fa-comment"></i> 128</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Track Card 6 -->
+                <div class="track-card" data-genre="pop">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400" alt="Starlight">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Starlight</h3>
+                        <p class="track-artist">by Luna Park</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Pop</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.3</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 6.5K</span>
+                            <span><i class="fas fa-comment"></i> 95</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Track Card 7 -->
+                <div class="track-card" data-genre="electronic">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=400" alt="Digital Horizon">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Digital Horizon</h3>
+                        <p class="track-artist">by Synth Wave</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Electronic</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 5.8K</span>
+                            <span><i class="fas fa-comment"></i> 87</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Track Card 8 -->
+                <div class="track-card" data-genre="jazz">
+                    <div class="track-artwork">
+                        <img src="https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?w=400" alt="Velvet Nights">
+                        <button class="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="favorite-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="track-info">
+                        <h3 class="track-title">Velvet Nights</h3>
+                        <p class="track-artist">by Miles Ahead Trio</p>
+                        <div class="track-meta">
+                            <span class="track-genre">Jazz</span>
+                            <div class="track-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                        <div class="track-stats">
+                            <span><i class="fas fa-play"></i> 4.2K</span>
+                            <span><i class="fas fa-comment"></i> 73</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="btn-primary btn-large load-more-btn">
+                    <i class="fas fa-plus"></i> Load More Tracks
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-music"></i>
+                        <span>Track Trials</span>
+                    </div>
+                    <p>Empowering artists through honest feedback and community-driven music evaluation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="discover.html">Discover Music</a></li>
+                        <li><a href="submit.html">Submit Track</a></li>
+                        <li><a href="leaderboard.html">Leaderboards</a></li>
+                        <li><a href="forum.html">Community Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Track Trials. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="discover-script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"19a393b54aab4d848a888fa7ccc6f857","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

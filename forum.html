@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Forum - Track Trials</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="forum-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-music"></i>
+                    <span>Track Trials</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="discover.html">Discover</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="forum.html" class="active">Community</a></li>
+                    <li><a href="submit.html">Submit Track</a></li>
+                    <li><a href="profile.html">Artists</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#login" class="btn-secondary">Sign In</a>
+                    <a href="#signup" class="btn-primary">Get Started</a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Community Forum</h1>
+            <p class="page-subtitle">Connect, discuss, and share insights with fellow artists and music lovers</p>
+        </div>
+    </section>
+
+    <!-- Forum Section -->
+    <section class="forum-section">
+        <div class="container">
+            <div class="forum-layout">
+                <!-- Main Content -->
+                <div class="forum-main">
+                    <!-- Forum Header -->
+                    <div class="forum-header">
+                        <div class="forum-tabs">
+                            <button class="forum-tab active" data-tab="all">All Discussions</button>
+                            <button class="forum-tab" data-tab="feedback">Track Feedback</button>
+                            <button class="forum-tab" data-tab="production">Production Tips</button>
+                            <button class="forum-tab" data-tab="industry">Industry Talk</button>
+                        </div>
+                        <button class="btn-primary" id="newThreadBtn">
+                            <i class="fas fa-plus"></i> New Thread
+                        </button>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="forum-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search discussions..." class="search-input">
+                    </div>
+
+                    <!-- Threads List -->
+                    <div class="threads-list">
+                        <!-- Thread 1 - Pinned -->
+                        <div class="thread-item pinned">
+                            <div class="thread-icon">
+                                <i class="fas fa-thumbtack"></i>
+                            </div>
+                            <div class="thread-avatar">
+                                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100" alt="User">
+                            </div>
+                            <div class="thread-content">
+                                <div class="thread-header-row">
+                                    <h3 class="thread-title">
+                                        <span class="pinned-badge">Pinned</span>
+                                        Welcome to Track Trials Community - Read This First!
+                                    </h3>
+                                </div>
+                                <div class="thread-meta">
+                                    <span class="thread-author">Admin Team</span>
+                                    <span class="thread-category">Announcements</span>
+                                    <span class="thread-time"><i class="fas fa-clock"></i> 2 weeks ago</span>
+                                </div>
+                                <p class="thread-excerpt">Important guidelines for participating in our community and getting the most out of Track Trials...</p>
+                            </div>
+                            <div class="thread-stats">
+                                <div class="stat">
+                                    <i class="fas fa-comment"></i>
+                                    <span>45</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-eye"></i>
+                                    <span>1.2K</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Thread 2 -->
+                        <div class="thread-item">
+                            <div class="thread-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="User">
+                            </div>
+                            <div class="thread-content">
+                                <h3 class="thread-title">Looking for honest feedback on my new electronic track</h3>
+                                <div class="thread-meta">
+                                    <span class="thread-author">Sarah Martinez</span>
+                                    <span class="thread-category">Track Feedback</span>
+                                    <span class="thread-time"><i class="fas fa-clock"></i> 2 hours ago</span>
+                                </div>
+                                <p class="thread-excerpt">Hey everyone! I just finished my latest track and would love to get some constructive feedback on the mix and overall production...</p>
+                            </div>
+                            <div class="thread-stats">
+                                <div class="stat">
+                                    <i class="fas fa-comment"></i>
+                                    <span>12</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-eye"></i>
+                                    <span>89</span>
+                                </div>
+                                <div class="stat hot">
+                                    <i class="fas fa-fire"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Thread 3 -->
+                        <div class="thread-item">
+                            <div class="thread-avatar">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="User">
+                            </div>
+                            <div class="thread-content">
+                                <h3 class="thread-title">Best VST plugins for hip-hop production in 2024?</h3>
+                                <div class="thread-meta">
+                                    <span class="thread-author">Marcus Johnson</span>
+                                    <span class="thread-category">Production Tips</span>
+                                    <span class="thread-time"><i class="fas fa-clock"></i> 5 hours ago</span>
+                                </div>
+                                <p class="thread-excerpt">What are your go-to plugins for producing modern hip-hop? Looking to upgrade my toolkit...</p>
+                            </div>
+                            <div class="thread-stats">
+                                <div class="stat">
+                                    <i class="fas fa-comment"></i>
+                                    <span>28</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-eye"></i>
+                                    <span>234</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Thread 4 -->
+                        <div class="thread-item">
+                            <div class="thread-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="User">
+                            </div>
+                            <div class="thread-content">
+                                <h3 class="thread-title">How to get noticed by A&R representatives?</h3>
+                                <div class="thread-meta">
+                                    <span class="thread-author">Alex Rivera</span>
+                                    <span class="thread-category">Industry Talk</span>
+                                    <span class="thread-time"><i class="fas fa-clock"></i> 1 day ago</span>
+                                </div>
+                                <p class="thread-excerpt">I've been making music for years but struggling to get industry attention. Any tips from those who've been successful?</p>
+                            </div>
+                            <div class="thread-stats">
+                                <div class="stat">
+                                    <i class="fas fa-comment"></i>
+                                    <span>34</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-eye"></i>
+                                    <span>456</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Thread 5 -->
+                        <div class="thread-item">
+                            <div class="thread-avatar">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="User">
+                            </div>
+                            <div class="thread-content">
+                                <h3 class="thread-title">Mixing vocals: Common mistakes to avoid</h3>
+                                <div class="thread-meta">
+                                    <span class="thread-author">Emma Chen</span>
+                                    <span class="thread-category">Production Tips</span>
+                                    <span class="thread-time"><i class="fas fa-clock"></i> 2 days ago</span>
+                                </div>
+                                <p class="thread-excerpt">After years of production, here are the most common vocal mixing mistakes I see beginners make...</p>
+                            </div>
+                            <div class="thread-stats">
+                                <div class="stat">
+                                    <i class="fas fa-comment"></i>
+                                    <span>56</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-eye"></i>
+                                    <span>892</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Thread 6 -->
+                        <div class="thread-item">
+                            <div class="thread-avatar">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="User">
+                            </div>
+                            <div class="thread-content">
+                                <h3 class="thread-title">Collaboration opportunity: Looking for a vocalist</h3>
+                                <div class="thread-meta">
+                                    <span class="thread-author">David Park</span>
+                                    <span class="thread-category">Collaboration</span>
+                                    <span class="thread-time"><i class="fas fa-clock"></i> 3 days ago</span>
+                                </div>
+                                <p class="thread-excerpt">Producer here working on an indie-pop project. Need a vocalist with a soulful voice. DM if interested!</p>
+                            </div>
+                            <div class="thread-stats">
+                                <div class="stat">
+                                    <i class="fas fa-comment"></i>
+                                    <span>18</span>
+                                </div>
+                                <div class="stat">
+                                    <i class="fas fa-eye"></i>
+                                    <span>167</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">4</button>
+                        <button class="page-btn">5</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="forum-sidebar">
+                    <!-- Categories -->
+                    <div class="sidebar-card">
+                        <h4><i class="fas fa-folder"></i> Categories</h4>
+                        <div class="categories-list">
+                            <div class="category-item">
+                                <div class="category-icon" style="background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);">
+                                    <i class="fas fa-music"></i>
+                                </div>
+                                <div class="category-info">
+                                    <h5>Track Feedback</h5>
+                                    <span>234 threads</span>
+                                </div>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon" style="background: linear-gradient(135deg, #10B981 0%, #059669 100%);">
+                                    <i class="fas fa-sliders-h"></i>
+                                </div>
+                                <div class="category-info">
+                                    <h5>Production Tips</h5>
+                                    <span>189 threads</span>
+                                </div>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon" style="background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);">
+                                    <i class="fas fa-briefcase"></i>
+                                </div>
+                                <div class="category-info">
+                                    <h5>Industry Talk</h5>
+                                    <span>156 threads</span>
+                                </div>
+                            </div>
+                            <div class="category-item">
+                                <div class="category-icon" style="background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="category-info">
+                                    <h5>Collaboration</h5>
+                                    <span>98 threads</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Popular Tags -->
+                    <div class="sidebar-card">
+                        <h4><i class="fas fa-tags"></i> Popular Tags</h4>
+                        <div class="tags-cloud">
+                            <span class="tag">#mixing</span>
+                            <span class="tag">#mastering</span>
+                            <span class="tag">#vocals</span>
+                            <span class="tag">#production</span>
+                            <span class="tag">#beats</span>
+                            <span class="tag">#collaboration</span>
+                            <span class="tag">#feedback</span>
+                            <span class="tag">#marketing</span>
+                            <span class="tag">#plugins</span>
+                            <span class="tag">#daw</span>
+                        </div>
+                    </div>
+
+                    <!-- Active Members -->
+                    <div class="sidebar-card">
+                        <h4><i class="fas fa-user-friends"></i> Active Members</h4>
+                        <div class="active-members">
+                            <div class="member-item">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Member">
+                                <div class="member-info">
+                                    <h5>Sarah Martinez</h5>
+                                    <span>145 posts</span>
+                                </div>
+                                <div class="online-status"></div>
+                            </div>
+                            <div class="member-item">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Member">
+                                <div class="member-info">
+                                    <h5>Marcus Johnson</h5>
+                                    <span>128 posts</span>
+                                </div>
+                                <div class="online-status"></div>
+                            </div>
+                            <div class="member-item">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="Member">
+                                <div class="member-info">
+                                    <h5>Emma Chen</h5>
+                                    <span>112 posts</span>
+                                </div>
+                                <div class="online-status offline"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Forum Stats -->
+                    <div class="sidebar-card stats-card">
+                        <h4><i class="fas fa-chart-bar"></i> Forum Stats</h4>
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-number">1,234</span>
+                                <span class="stat-label">Threads</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">8,456</span>
+                                <span class="stat-label">Posts</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">3,421</span>
+                                <span class="stat-label">Members</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-number">234</span>
+                                <span class="stat-label">Online</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-music"></i>
+                        <span>Track Trials</span>
+                    </div>
+                    <p>Empowering artists through honest feedback and community-driven music evaluation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="discover.html">Discover Music</a></li>
+                        <li><a href="submit.html">Submit Track</a></li>
+                        <li><a href="leaderboard.html">Leaderboards</a></li>
+                        <li><a href="forum.html">Community Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Track Trials. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="forum-script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"19a393b54aab4d848a888fa7ccc6f857","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
